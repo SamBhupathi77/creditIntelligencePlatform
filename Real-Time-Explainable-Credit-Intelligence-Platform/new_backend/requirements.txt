@@ -1,0 +1,16 @@
+fastapi
+uvicorn[standard]
+pymongo
+apscheduler
+python-dotenv
+pandas
+yfinance
+numpy
+joblib
+scikit-learn
+xgboost
+gunicorn
+gnews # <-- ADD
+transformers # <-- ADD
+torch # <-- ADD (dependency for transformers)
+shap # <-- ADD

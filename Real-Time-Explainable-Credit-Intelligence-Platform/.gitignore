@@ -1,0 +1,69 @@
+# =================================================================
+# General & OS Specific
+# =================================================================
+# Ignore IDE and editor folders
+.vscode/
+.idea/
+
+# Ignore OS-generated files
+.DS_Store
+Thumbs.db
+
+# Ignore any local environment variable files at the root
+/.env
+/.env.local
+
+
+# =================================================================
+# Backend (Python/FastAPI)
+# =================================================================
+# Ignore virtual environment folders
+new_backend/venv/
+new_backend/.venv/
+
+# Ignore Python cache files
+new_backend/__pycache__/
+new_backend/*.pyc
+
+# Ignore testing and type-checking cache
+new_backend/.pytest_cache/
+new_backend/.mypy_cache/
+new_backend/.coverage
+
+# Ignore Python build artifacts
+new_backend/build/
+new_backend/dist/
+new_backend/*.egg-info/
+
+# CRITICAL: Ignore environment variables file
+# This file contains your secret database connection string
+new_backend/.env
+new_backend\.env
+
+
+# =================================================================
+# Frontend (Node.js/React/Vite)
+# =================================================================
+# Ignore dependency folder, which is huge
+frontend/node_modules/
+
+# Ignore build output directories for both Vite and Create React App
+frontend/dist/
+frontend/build/
+
+# Ignore log files
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+
+# Ignore local environment variables for the frontend
+# FIX: Corrected typo from "fronted" to "frontend"
+frontend/.env
+frontend/.env.local
+frontend/.env.*.local
+
+# Ignore Vite-specific cache
+frontend/.vite/
+
+# Ignore testing coverage reports
+frontend/coverage/
